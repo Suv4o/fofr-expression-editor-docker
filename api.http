@@ -1,0 +1,142 @@
+### Expression Editor API
+
+# Base URL
+@baseUrl = http://localhost:5001
+
+### Health Check - Get predictions endpoint
+GET {{baseUrl}}/
+
+### Create Prediction - Default parameters
+POST {{baseUrl}}/predictions
+Content-Type: application/json
+
+{
+  "input": {
+    "aaa": 0,
+    "eee": 0,
+    "woo": 0,
+    "wink": 0,
+    "blink": 0,
+    "image": "https://replicate.delivery/pbxt/Lg7pzAsHjoZlGHtrfI4wnVZchV8G9XCyXXMG37YMyb4NoBiU/PhotoMaker_00001_.png",
+    "smile": 0,
+    "eyebrow": 0,
+    "pupil_x": 13.46,
+    "pupil_y": 0,
+    "src_ratio": 1,
+    "rotate_yaw": 0,
+    "crop_factor": 1.7,
+    "rotate_roll": 0,
+    "rotate_pitch": 10.54,
+    "sample_ratio": 1,
+    "output_format": "webp",
+    "output_quality": 95
+  }
+}
+
+### Create Prediction - Smiling expression
+POST {{baseUrl}}/predictions
+Content-Type: application/json
+
+{
+  "input": {
+    "aaa": 0,
+    "eee": 0,
+    "woo": 0,
+    "wink": 0,
+    "blink": 0,
+    "image": "https://replicate.delivery/pbxt/Lg7pzAsHjoZlGHtrfI4wnVZchV8G9XCyXXMG37YMyb4NoBiU/PhotoMaker_00001_.png",
+    "smile": 0.8,
+    "eyebrow": 0.2,
+    "pupil_x": 0,
+    "pupil_y": 0,
+    "src_ratio": 1,
+    "rotate_yaw": 0,
+    "crop_factor": 1.7,
+    "rotate_roll": 0,
+    "rotate_pitch": 0,
+    "sample_ratio": 1,
+    "output_format": "webp",
+    "output_quality": 95
+  }
+}
+
+### Create Prediction - Winking expression
+POST {{baseUrl}}/predictions
+Content-Type: application/json
+
+{
+  "input": {
+    "aaa": 0,
+    "eee": 0,
+    "woo": 0,
+    "wink": 1,
+    "blink": 0,
+    "image": "https://replicate.delivery/pbxt/Lg7pzAsHjoZlGHtrfI4wnVZchV8G9XCyXXMG37YMyb4NoBiU/PhotoMaker_00001_.png",
+    "smile": 0.5,
+    "eyebrow": 0,
+    "pupil_x": 0,
+    "pupil_y": 0,
+    "src_ratio": 1,
+    "rotate_yaw": 0,
+    "crop_factor": 1.7,
+    "rotate_roll": 0,
+    "rotate_pitch": 0,
+    "sample_ratio": 1,
+    "output_format": "webp",
+    "output_quality": 95
+  }
+}
+
+### Create Prediction - Talking "AAA" expression
+POST {{baseUrl}}/predictions
+Content-Type: application/json
+
+{
+  "input": {
+    "aaa": 1,
+    "eee": 0,
+    "woo": 0,
+    "wink": 0,
+    "blink": 0,
+    "image": "https://replicate.delivery/pbxt/Lg7pzAsHjoZlGHtrfI4wnVZchV8G9XCyXXMG37YMyb4NoBiU/PhotoMaker_00001_.png",
+    "smile": 0,
+    "eyebrow": 0.3,
+    "pupil_x": 0,
+    "pupil_y": 0,
+    "src_ratio": 1,
+    "rotate_yaw": 0,
+    "crop_factor": 1.7,
+    "rotate_roll": 0,
+    "rotate_pitch": 0,
+    "sample_ratio": 1,
+    "output_format": "png",
+    "output_quality": 100
+  }
+}
+
+### Create Prediction - Head rotation
+POST {{baseUrl}}/predictions
+Content-Type: application/json
+
+{
+  "input": {
+    "aaa": 0,
+    "eee": 0,
+    "woo": 0,
+    "wink": 0,
+    "blink": 0,
+    "image": "https://replicate.delivery/pbxt/Lg7pzAsHjoZlGHtrfI4wnVZchV8G9XCyXXMG37YMyb4NoBiU/PhotoMaker_00001_.png",
+    "smile": 0.3,
+    "eyebrow": 0,
+    "pupil_x": 10,
+    "pupil_y": 5,
+    "src_ratio": 1,
+    "rotate_yaw": 15,
+    "crop_factor": 1.7,
+    "rotate_roll": 5,
+    "rotate_pitch": 10,
+    "sample_ratio": 1,
+    "output_format": "webp",
+    "output_quality": 95
+  }
+}
